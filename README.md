@@ -15,6 +15,6 @@ My biggest one so far, EclipseData, did $125K+ in revenue. I founded it in 2024 
 - **MindFlow**: conversational mind-mapping, built for HackTX 2025
 - **CommitSync**, **LumaDiscover**: small tools I built for myself
 
-I'm looking for an ops or biz ops role at an early-stage startup from fall 2027, somewhere I can own things end to end.
+I'm looking for an ops or biz ops role at an early-stage startup from fall 2027, somewhere I can own things end to end. I'm also open to a remote internship in summer 2027.
 
 Reach me at [hello@usmankhan.io](mailto:hello@usmankhan.io) or on [LinkedIn](https://linkedin.com/in/usmankhan06).
